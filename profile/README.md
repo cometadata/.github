@@ -8,4 +8,4 @@ For more information visit [cometadata.org](https://www.cometadata.org/).
 
 ## Get involved 
 
-Find out more about COMET's projects at [cometadata.org/projects](https://www.cometadata.org/projects) and get in touch with Dione Mentis ([dione.mentis@datacite.org](mailto:dione.mentis@datacite.org)) and Adam Buttrick ([adam.buttrick@datacite.edu](mailto:adam.buttrick@datacite.org)) to collaborate. 
+Find out more about COMET's projects at [cometadata.org/projects](https://www.cometadata.org/projects) and get in touch with Dione Mentis ([dione.mentis@datacite.org](mailto:dione.mentis@datacite.org)) and Adam Buttrick ([adam.buttrick@datacite.org](mailto:adam.buttrick@datacite.org)) to collaborate. 
